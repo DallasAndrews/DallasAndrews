@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hey, I'm DallasAndrews
 
-<!--
-**DallasAndrews/DallasAndrews** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer · speaks Norwegian
 
-Here are some ideas to get you started:
+> Hello there! I'm a freelance developer who enjoys hiking. Building things with TypeScript & Next.js. Speaks Hungarian, French & a bit of Indonesian. 🧪
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Things I'm into
+
+- testing
+- side projects
+- databases
+
+### When I'm not coding
+
+- Into coffee brewing and climbing
+- Usually outside when the weather cooperates
+
+### Fun fact
+
+- ⚡ I prefer tabs, but I will not fight you about it.
+
+### Tech I use
+
+- Python
+- OCaml
+- Julia
+- TypeScript & React
+- PHP
+- Ruby
+- Java & Kotlin
+
+### Who am I
+
+- 💬 Ask me about developer tooling
+- 🌱 Learning Greek and Lithuanian
+- 🔭 Currently building a parser for an obscure format
